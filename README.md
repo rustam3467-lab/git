@@ -8,3 +8,6 @@
 
 ## Задание 3
 [Граф коммитов репозитория](https://github.com/rustam3467-lab/git/network)
+
+## Задание 4
+[Граф коммитов репозитория](https://github.com/rustam3467-lab/git/network)
